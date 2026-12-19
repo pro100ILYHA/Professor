@@ -1,0 +1,4 @@
+H:\Тестирование\Практическая работа №1\Caclulate\Caclulate\obj\Debug\Caclulate.csproj.AssemblyReference.cache
+H:\Тестирование\Практическая работа №1\Caclulate\Caclulate\obj\Debug\Caclulate.Properties.Resources.resources
+H:\Тестирование\Практическая работа №1\Caclulate\Caclulate\obj\Debug\Caclulate.csproj.GenerateResource.cache
+H:\Тестирование\Практическая работа №1\Caclulate\Caclulate\obj\Debug\Caclulate.csproj.CoreCompileInputs.cache

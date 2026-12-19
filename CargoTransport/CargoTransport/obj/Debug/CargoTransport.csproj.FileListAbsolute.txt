@@ -1,0 +1,10 @@
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\bin\Debug\CargoTransport.exe.config
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\bin\Debug\CargoTransport.exe
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\bin\Debug\CargoTransport.pdb
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.csproj.AssemblyReference.cache
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.Properties.Resources.resources
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.csproj.GenerateResource.cache
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.csproj.CoreCompileInputs.cache
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.exe
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.pdb
+H:\ТРЗБД\Курсовая работа\CargoTransport\CargoTransport\obj\Debug\CargoTransport.exe.config
